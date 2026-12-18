@@ -1,0 +1,18 @@
+name: Renomear site para index.html
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renomear arquivo
+        run: git mv site-bypass-info.html index.html
+      - name: Commit da renomeacao
+        run: |
+          git config user.name "Sampaio12"
+          git config user.email "sampaio12@users.noreply.github.com"
+          git commit -m "Site BYPASS Info — versão pública"
+          git push
