@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sampaio12.github.io/bypass-info/sitemap.xml
